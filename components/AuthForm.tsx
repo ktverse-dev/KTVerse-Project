@@ -33,11 +33,11 @@ export default function AuthForm({ mode }: { mode: "signup" | "login" }) {
         });
         const result = await response.json();
         if (!response.ok) throw new Error(result.error || "Could not create account.");
+        setRecoveryCodes(result.recoveryCodes || []);
         const { error: loginError } = await supabase.auth.signInWithPassword({
           email: usernameToAuthEmail(normalizedUsername), password
         });
         if (loginError) throw loginError;
-        setRecoveryCodes(result.recoveryCodes || []);
         setMessage("Your account is ready. Save these recovery codes somewhere safe; they will only be shown once.");
       } else {
         const { error } = await supabase.auth.signInWithPassword({
