@@ -1,0 +1,2 @@
+import {Layout} from "@/components/Site";
+export default function Updates(){return <Layout><main className="pagehead"><div className="eyebrow">What's happening</div><h1>Latest updates</h1><p className="muted">Announcements, milestones, project news and community events.</p><div className="card"><span className="pill">WELCOME</span><h3>KTVerse is taking shape</h3><p className="muted">The community hub is being prepared. Follow official channels for verified announcements and use this space for sourced updates.</p></div></main></Layout>}
