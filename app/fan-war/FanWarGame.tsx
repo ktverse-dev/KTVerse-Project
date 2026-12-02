@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 
 type Team = "nihar" | "trigun";
 type Scores = { nihar: number; trigun: number };
@@ -46,9 +46,7 @@ export default function FanWarGame() {
   const [round, setRound] = useState(0);
   const [answers, setAnswers] = useState<number[]>([]);
   const [toast, setToast] = useState("");
-  const [sound, setSound] = useState(false);
   const [nickname, setNickname] = useState("");
-  const [played, setPlayed] = useState(false);
 
   useEffect(() => {
     try {
@@ -76,7 +74,6 @@ export default function FanWarGame() {
     updateScore(option.team, option.points);
     setAnswers(previous => [...previous, round]);
     setToast(option.roast);
-    setPlayed(true);
   }
 
   function nextRound() {
@@ -84,7 +81,6 @@ export default function FanWarGame() {
     setRound(previous => (previous + 1) % rounds.length);
     if (finished) {
       setAnswers([]);
-      setPlayed(false);
     }
   }
 
@@ -93,7 +89,6 @@ export default function FanWarGame() {
     try { localStorage.removeItem(STORAGE_KEY); } catch {}
     setAnswers([]);
     setRound(0);
-    setPlayed(false);
     setToast("Scoreboard reset. The rivalry has been rebooted.");
   }
 
