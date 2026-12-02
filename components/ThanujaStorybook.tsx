@@ -44,10 +44,10 @@ const chapters = [
     credit: "Photo: Tupaki gallery · open source article"
   },
   {
-    no: "06", label: "A DIFFERENT STAGE", title: "Cooking, comedy & connection",
-    years: "COOKU WITH JATHARATNalu",
-    body: "Away from scripted roles, Thanuja appeared on ETV's Cooku with Jathiratnalu, a cooking-comedy reality show. ABP Desam reports that she finished as runner-up. The appearance showed another side of her public journey beyond serial characters.",
-    note: "A new format, a different kind of performance.",
+    no: "06", label: "A DIFFERENT STAGE", title: "Cooku with Jathiratnalu",
+    years: "ETV · COOKING-COMEDY REALITY SHOW",
+    body: "Thanuja explored a different format through ETV's Cooku with Jathiratnalu. ABP Desam reported her as a runner-up in the first season. In August 2026, Samayam Telugu reported that she returned for Season 2 and won the title. It became a notable non-fiction milestone alongside her acting work.",
+    note: "From the screen to the kitchen — and a Season 2 title.",
     image: "https://pbs.twimg.com/profile_images/2009459291653378050/4SyG4U5h.jpg",
     credit: "Photo: public social-media image · verify usage rights before reuse"
   },
@@ -61,11 +61,19 @@ const chapters = [
   },
   {
     no: "08", label: "AFTER THE FINALE", title: "The story keeps moving",
-    years: "2026 · NEW APPEARANCES & PROJECTS",
-    body: "After Bigg Boss, Thanuja and fellow contestant Kalyan Padala appeared in a Star Maa Sankranti special, reported in January 2026. Her screen credits also include Legally Veer and Hatah. For Hatah, trade coverage described it as a psychological horror thriller; the exact role and current release details should be confirmed against the film's official credits.",
+    years: "2026 · APPEARANCES & FILM PROJECTS",
+    body: "After Bigg Boss, Thanuja and fellow contestant Kalyan Padala appeared in a Star Maa Sankranti special, reported in January 2026. Her screen credits include Legally Veer. She is also part of Hatah, a mystical suspense thriller directed by Anush Gorak and produced by Kiran Abbavaram and Shivashankar Naidu. Thanuja said she had been associated with the project for nearly three years.",
     note: "The next chapter is still being written.",
     image: "https://content.tupaki.com/h-upload/2025/12/24/1054115-snapinsta-ai3490844142463378108.webp",
     credit: "Photo: Tupaki gallery · open source article"
+  },
+  {
+    no: "09", label: "A NEW FILM CHAPTER", title: "Hatah — a date to come",
+    years: "2026 · MYSTICAL THRILLER",
+    body: "Hatah features Thanuja Puttaswamy alongside Kushlu Maddala, Rehman and Namritha MV. The teaser launched in September 2026 and the film was initially announced for 6 November. The makers postponed that release on 4 November, citing release-date clashes and the need to deliver the intended theatrical sound experience. As of the latest reports checked for this profile, a revised date had not been announced.",
+    note: "A new date. A new chapter waiting to open.",
+    image: "https://pbs.twimg.com/media/G8roxc_XYAApYjc.jpg",
+    credit: "Image: public Bigg Boss promotional post · rights remain with original owner"
   },
 ];
 
@@ -88,7 +96,7 @@ export default function ThanujaStorybook() {
         <div className="storybook-book">
           <aside className="storybook-spine"><span>KTV</span><b>THANUJA · THE JOURNEY</b></aside>
           <div className="storybook-left">
-            <div className="book-small">CHAPTER {current.no} / 08</div>
+            <div className="book-small">CHAPTER {current.no} / 09</div>
             <div className="book-left-rule" />
             <div className="book-quote">“{current.note}”</div>
             <div className="book-left-bottom"><span>THANUJA PUTTASWAMY</span><span>{current.years}</span></div>
@@ -128,7 +136,10 @@ export default function ThanujaStorybook() {
         <div className="storybook-source-links">
           <a href="https://telugu.abplive.com/entertainment/tv/thanuja-puttaswamy-biography-real-life-serials-bigg-boss-journey-unknown-facts-251277" target="_blank" rel="noreferrer">ABP Desam · Biography & Cooku with Jathiratnalu ↗</a>
           <a href="https://nettv4u.com/celebrity/kannada/actress/thanuja-puttaswamy" target="_blank" rel="noreferrer">NETTV4U · Career & awards ↗</a>
+          <a href="https://telugu.samayam.com/tv/news/thanuja-puttaswamy-is-the-winner-of-cooku-with-jathiratnalu-season-2-grand-finale-episode-38/articleshow/133062120.cms" target="_blank" rel="noreferrer">Samayam Telugu · Cooku Season 2 winner ↗</a>
           <a href="https://timesofindia.indiatimes.com/topic/thanuja-puttaswamy/news" target="_blank" rel="noreferrer">Times of India · News archive ↗</a>
+          <a href="https://www.cinemaexpress.com/telugu/news/2026/Sep/19/kiran-abbavarams-hatah-teaser-out-now-release-date-locked" target="_blank" rel="noreferrer">Cinema Express · Hatah cast & teaser ↗</a>
+          <a href="https://teluguscope.com/hatah-postponed-kiran-abbavaram-thriller-6-november/" target="_blank" rel="noreferrer">Hatah postponement report ↗</a>
           <a href="https://www.youtube.com/@Thanuja_Puttaswamy5" target="_blank" rel="noreferrer">Thanuja Puttaswamy Official · YouTube ↗</a>
           <a href="https://www.instagram.com/thanuja_puttaswamy_/" target="_blank" rel="noreferrer">Instagram · @thanuja_puttaswamy_ ↗</a>
         </div>
