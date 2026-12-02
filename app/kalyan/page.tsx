@@ -1,2 +1,20 @@
-import {Layout} from "@/components/Site";
-export default function Kalyan(){return <Layout><main className="pagehead"><div className="eyebrow">The story · 02</div><h1>Kalyan Padala</h1><p className="muted">A fan-curated profile celebrating his public journey and achievements.</p><div className="notice">This page is an unofficial fan tribute. Verify facts and dates against reliable public sources, and use only content you have permission to publish.</div><section className="section"><h2 className="serif">Journey & achievements</h2><p className="muted">Add verified career details, public milestones, show appearances and achievements through the admin dashboard.</p><div className="cards"><div className="card"><span className="pill">BACKGROUND</span><h3>Early journey</h3><p className="muted">A sourced overview of his background.</p></div><div className="card"><span className="pill">MILESTONES</span><h3>Achievements</h3><p className="muted">Notable public accomplishments.</p></div><div className="card"><span className="pill">GALLERY</span><h3>Memorable moments</h3><p className="muted">Permission-cleared fan gallery.</p></div></div></section></main></Layout>}
+import { Layout } from "@/components/Site";
+import EditableContentSections from "@/components/EditableContentSections";
+import { getPublishedContent } from "@/lib/site-content";
+
+export const dynamic = "force-dynamic";
+
+export default async function Kalyan() {
+  const blocks = await getPublishedContent("kalyan");
+  const intro = blocks.find(item => item.block_key === "intro");
+  const extra = blocks.filter(item => item.block_key !== "intro");
+  return <Layout><main className="pagehead">
+    <div className="eyebrow">{intro?.eyebrow || "The story · 02"}</div>
+    <h1>{intro?.title || "Kalyan Padala"}</h1>
+    <p className="muted">{intro?.body || "A fan-curated profile celebrating his public journey and achievements."}</p>
+    {intro?.image_url ? <img className="profile-editor-image" src={intro.image_url} alt={intro.title || "Kalyan Padala"} /> : null}
+    <div className="notice">This page is an unofficial fan tribute. Verify facts and dates against reliable public sources, and use only content you have permission to publish.</div>
+    <EditableContentSections items={extra} heading="Journey & achievements" />
+    {!extra.length ? <section className="section"><h2 className="serif">Journey & achievements</h2><p className="muted">Add verified career details, public milestones, show appearances and achievements through the admin dashboard. Create content blocks with IDs such as early-journey, milestones or gallery.</p></section> : null}
+  </main></Layout>;
+}
