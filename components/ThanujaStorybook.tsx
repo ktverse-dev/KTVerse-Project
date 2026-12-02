@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-const chapters = [
+const defaultChapters = [
   {
     no: "01", label: "THE BEGINNING", title: "A story takes shape",
     years: "BENGALURU · EARLY YEARS",
@@ -77,7 +77,21 @@ const chapters = [
   },
 ];
 
-export default function ThanujaStorybook() {
+type EditableChapter = { block_key: string; title: string; eyebrow: string; body: string; image_url: string | null; sort_order: number };
+
+export default function ThanujaStorybook({ content = [] }: { content?: EditableChapter[] }) {
+  const chapters = defaultChapters.map((chapter, index) => {
+    const key = `chapter-${String(index + 1).padStart(2, "0")}`;
+    const override = content.find((item) => item.block_key === key);
+    if (!override) return chapter;
+    return {
+      ...chapter,
+      title: override.title || chapter.title,
+      label: override.eyebrow || chapter.label,
+      body: override.body || chapter.body,
+      image: override.image_url || chapter.image,
+    };
+  });
   const [page, setPage] = useState(0);
   const current = chapters[page];
   const previous = () => setPage((p) => Math.max(0, p - 1));
