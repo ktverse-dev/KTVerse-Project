@@ -71,7 +71,7 @@ export default function FanWarGame() {
   function choose(index: number) {
     if (!team || answers.includes(round)) return;
     const option = current.options[index];
-    updateScore(option.team, option.points);
+    updateScore(team, option.points);
     setAnswers(previous => [...previous, round]);
     setToast(option.roast);
   }
@@ -121,7 +121,7 @@ export default function FanWarGame() {
       </section>
 
       <section className="fw-score-wrap" aria-label="Fandom scoreboard">
-        <div className="fw-score-head"><span>GLOBAL SCOREBOARD <i>LOCAL DEVICE SCORE</i></span><span>{total.toLocaleString()} TOTAL POINTS</span></div>
+        <div className="fw-score-head"><span>LOCAL SCOREBOARD <i>SAVED ON THIS DEVICE</i></span><span>{total.toLocaleString()} TOTAL POINTS</span></div>
         <div className="fw-score-bar"><div className="fw-bar-nihar" style={{width: total ? (scores.nihar / total * 100) + "%" : "50%"}}/><div className="fw-bar-trigun" style={{width: total ? (scores.trigun / total * 100) + "%" : "50%"}}/></div>
         <div className="fw-score-numbers"><div><b>{scores.nihar.toLocaleString()}</b><span>NIHAR MUKESH</span></div><div className="fw-score-status">{leader === "tie" ? "DEAD HEAT 🤝" : leader === "nihar" ? "NIHAR LEADS ⚡" : "TRIGUN LEADS 🔥"}</div><div className="fw-score-right"><b>{scores.trigun.toLocaleString()}</b><span>ACTOR TRIGUN</span></div></div>
         <p className="fw-local-note">Scores are saved on this device. Bring your squad together and compare your totals!</p>
