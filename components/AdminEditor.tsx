@@ -77,6 +77,9 @@ export default function AdminEditor() {
         <label className="field">Page<select value={page} onChange={e => { setPage(e.target.value); fresh(); }} className="admin-select">{pages.map(key => <option key={key} value={key}>{key.toUpperCase()}</option>)}</select></label>
         <button className="btn ghost" type="button" onClick={fresh}>＋ New content block</button>
       </div>
+      <div className="notice admin-help">
+        <strong>Content IDs guide:</strong> Home uses <code>hero</code>, <code>thanuja-card</code> and <code>kalyan-card</code>. Thanuja storybook chapters use <code>chapter-01</code> through <code>chapter-09</code>. Kalyan, Community and Updates use <code>intro</code> for the page introduction; any other ID creates an additional content section.
+      </div>
       <section className="admin-edit card">
         <div className="eyebrow">{draft.id ? "EDIT CONTENT" : "NEW CONTENT BLOCK"}</div>
         <div className="grid2">
