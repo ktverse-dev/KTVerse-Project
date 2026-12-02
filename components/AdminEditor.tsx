@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { supabase } from "@/lib/supabase";
 
 type Item = { id: string; page_key: string; block_key: string; title: string; eyebrow: string; body: string; image_url: string | null; sort_order: number; published: boolean };
-const pages = ["home", "thanuja", "kalyan", "community", "updates", "global"];
+const pages = ["home", "thanuja", "kalyan", "community", "updates"];
 const blank = (): Omit<Item, "id"> => ({ page_key: "home", block_key: "", title: "", eyebrow: "", body: "", image_url: "", sort_order: 0, published: true });
 
 export default function AdminEditor() {
@@ -74,7 +74,7 @@ export default function AdminEditor() {
     {message ? <div className="notice" role="status">{message}</div> : null}
     {loading ? <p className="muted">Checking administrator access…</p> : message.includes("Sign in") || message.includes("Administrator") || message.includes("invalid") ? null : <>
       <div className="admin-toolbar">
-        <label className="field">Page<select value={page} onChange={e => { setPage(e.target.value); fresh(); }} className="admin-select">{pages.map(key => <option key={key} value={key}>{key.toUpperCase()}</option>)}</select></label>
+        <label className="field">Page<select value={page} onChange={e => { setPage(e.target.value); setDraft({ ...blank(), page_key: e.target.value }); }} className="admin-select">{pages.map(key => <option key={key} value={key}>{key.toUpperCase()}</option>)}</select></label>
         <button className="btn ghost" type="button" onClick={fresh}>＋ New content block</button>
       </div>
       <div className="notice admin-help">
