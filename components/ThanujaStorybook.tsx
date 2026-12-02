@@ -8,7 +8,7 @@ const chapters = [
     years: "BENGALURU · EARLY YEARS",
     body: "Thanuja Puttaswamy, also known professionally as Thanuja Gowda, grew up in Bengaluru. Published profiles report that she completed her education in the city and graduated from Bangalore University. She has generally kept her personal life private, so this story stays focused on her public work.",
     note: "A grounded beginning, before the cameras.",
-    image: "https://akamaividz2.zee5.com/image/upload/w_1170,h_658,c_scale,f_webp,q_auto:eco/resources/0-1-6z5206754/list/00000075f443c22d07f24d088ed429a0e499f398.jpg",
+    image: "https://content.tupaki.com/h-upload/2025/12/24/1054123-snapinsta-ai3711394347733919229.webp",
     credit: "Photo: Tupaki editorial gallery · contemporary portrait"
   },
   {
@@ -24,8 +24,8 @@ const chapters = [
     years: "2014 · ANDALA RAKSHASI",
     body: "Thanuja entered Telugu television with Andala Rakshasi. The move introduced her to a new audience and led into the role that would become one of the most recognisable chapters of her career.",
     note: "The next role would change everything.",
-    image: "https://content.tupaki.com/h-upload/2025/12/24/1054123-snapinsta-ai3711394347733919229.webp",
-    credit: "Photo: Thanuja editorial gallery · portrait, not a serial still"
+    image: "https://content.tupaki.com/h-upload/2025/12/24/1054115-snapinsta-ai3490844142463378108.webp",
+    credit: "Photo: Tupaki editorial gallery · portrait, not an Andala Rakshasi still"
   },
   {
     no: "04", label: "THE PARVATHI YEARS", title: "Muddha Mandaram",
@@ -40,7 +40,7 @@ const chapters = [
     years: "2019–2022 · TAMIL & TELUGU",
     body: "In 2019, she took the title role of Shakthi in the Tamil serial Siva Manasula Sakthi, opposite Vikram Shri. After that chapter, she returned to Telugu television with Agnipariksha in 2021. The serial was later dubbed into Kannada as Agniparikshe, expanding its reach to another language audience.",
     note: "Different characters. Different languages. The same craft.",
-    image: "https://content.tupaki.com/h-upload/2025/12/24/1054123-snapinsta-ai3711394347733919229.webp",
+    image: "https://akamaividz2.zee5.com/image/upload/w_1170,h_658,c_scale,f_webp,q_auto:eco/resources/0-1-6z5206754/list/00000075f443c22d07f24d088ed429a0e499f398.jpg",
     credit: "Photo: ZEE5 · Agnipariksha episode still"
   },
   {
@@ -56,7 +56,7 @@ const chapters = [
     years: "7 SEP – 21 DEC 2025 · 105 DAYS",
     body: "Thanuja entered Bigg Boss Telugu 9 on launch day and reached the finale after the full 105-day season. She finished as the first runner-up, with Kalyan Padala taking the title. The reality show introduced her to a broader cross-section of viewers and created a new chapter in her public journey.",
     note: "A long run, a finale finish, and a new wave of fans.",
-    image: "https://img.youtube.com/vi/3uhHj6HAuWk/hqdefault.jpg",
+    image: "https://pbs.twimg.com/media/G8roxc_XYAApYjc.jpg",
     credit: "Photo: Bigg Boss Telugu 9 promotional image · rights with broadcaster"
   },
   {
@@ -64,15 +64,15 @@ const chapters = [
     years: "2026 · APPEARANCES & FILM PROJECTS",
     body: "After Bigg Boss, Thanuja and fellow contestant Kalyan Padala appeared in a Star Maa Sankranti special, reported in January 2026. Her screen credits include Legally Veer. She is also part of Hatah, a mystical suspense thriller directed by Anush Gorak and produced by Kiran Abbavaram and Shivashankar Naidu. Thanuja said she had been associated with the project for nearly three years.",
     note: "The next chapter is still being written.",
-    image: "https://content.tupaki.com/h-upload/2025/12/24/1054115-snapinsta-ai3490844142463378108.webp",
-    credit: "Photo: Tupaki gallery · open source article"
+    image: "https://content.tupaki.com/h-upload/2025/12/24/1054123-snapinsta-ai3711394347733919229.webp",
+    credit: "Photo: Tupaki editorial gallery · contemporary portrait"
   },
   {
     no: "09", label: "A NEW FILM CHAPTER", title: "Hatah — a date to come",
     years: "2026 · MYSTICAL THRILLER",
     body: "Hatah features Thanuja Puttaswamy alongside Kushlu Maddala, Rehman and Namritha MV. The teaser launched in September 2026 and the film was initially announced for 6 November. The makers postponed that release on 4 November, citing release-date clashes and the need to deliver the intended theatrical sound experience. As of the latest reports checked for this profile, a revised date had not been announced.",
     note: "A new date. A new chapter waiting to open.",
-    image: "https://pbs.twimg.com/media/G8roxc_XYAApYjc.jpg",
+    image: "https://img.youtube.com/vi/3uhHj6HAuWk/hqdefault.jpg",
     credit: "Thumbnail: Pournami Entertainments · Hatah official teaser"
   },
 ];
